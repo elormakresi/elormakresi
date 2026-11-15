@@ -1,11 +1,11 @@
 # Hi, I'm Jerry Elorm Akresi
 
-Computational biologist working on microbial genomics and metagenomics including the identification of novel mucin degrading CAZymes and mucin utilizing bacteria.
+Computational biologist working on microbial genomics and metagenomics, including the identification of novel mucin-degrading CAZymes and mucin-utilizing bacteria.
 
 ## Publications and code
 
-- **[Limousia bacteria encode mucinolysome for mucin utilization in animal gut microbiomes]** ([Gut Microbes], [2026]) — [code](https://github.com/elormakresi/Mucinolysome-in-gut-microbiomes-of-farm-animals-and-humans)
-
+- ***Limousia* bacteria encode mucinolysome for mucin utilization in animal gut microbiomes** (*Gut Microbes*, 2026) — [paper](https://doi.org/10.1080/19490976.2026.2645267) · [code](https://github.com/elormakresi/Mucinolysome-in-gut-microbiomes-of-farm-animals-and-humans)
+  
 ## AI for computational biology (in progress)
 
 A project series building machine learning, deep learning, LLM, and MLOps skills on public biological data.
