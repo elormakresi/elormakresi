@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Jerry Elorm Akresi
 
-<!--
-**elormakresi/elormakresi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computational biologist working on microbial genomics and metagenomics including the identification of novel mucin degrading CAZymes and mucin utilizing bacteria.
 
-Here are some ideas to get you started:
+## Publications and code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Limousia bacteria encode mucinolysome for mucin utilization in animal gut microbiomes]** ([Gut Microbes], [2026]) — [code](https://github.com/elormakresi/Mucinolysome-in-gut-microbiomes-of-farm-animals-and-humans)
+
+## AI for computational biology (in progress)
+
+A project series building machine learning, deep learning, LLM, and MLOps skills on public biological data.
+
+| Project | Skills | Status |
+|---|---|---|
+| Breast cancer subtyping and survival (TCGA) | Classical ML | Planned |
+| DNA, protein, molecular, and single-cell models | Deep learning | Planned |
+| Literature and database assistant | LLM applications | Planned |
+| Productionized classifier | MLOps | Planned |
