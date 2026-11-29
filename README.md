@@ -12,7 +12,7 @@ A project series building machine learning, deep learning, LLM, and MLOps skills
 
 | Project | Skills | Status |
 |---|---|---|
-| Breast cancer subtyping and survival (TCGA) | Classical ML | Planned |
+| Breast cancer subtyping and survival (TCGA) | Classical ML | In progress (https://github.com/elormakresi/brca-subtype-classification) |
 | DNA, protein, molecular, and single-cell models | Deep learning | Planned |
 | Literature and database assistant | LLM applications | Planned |
 | Productionized classifier | MLOps | Planned |
